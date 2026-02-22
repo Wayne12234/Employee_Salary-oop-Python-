@@ -1,0 +1,15 @@
+class Employee:
+    def get_input(self):
+        self.emp_name = str(input("Enter your name : \n"))
+        self.base_sal = int(input("Enter your basic salary : \n"))
+        self.bonus = int(input("Enter your bonus : \n"))
+
+    def total(self):
+        self.total_salary = int( self.base_sal + self.bonus )
+        return self.total_salary
+    
+e1 = Employee()
+e1.get_input()
+e1.total()
+
+print(f"Total salary of {e1.emp_name} is {e1.total_salary}\n")
